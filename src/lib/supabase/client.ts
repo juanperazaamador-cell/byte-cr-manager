@@ -1,0 +1,8 @@
+import { createBrowserClient } from "@supabase/ssr";
+import { readPublicEnv } from "@/lib/env";
+
+/** Cliente de Supabase para componentes de cliente (navegador). */
+export function createClient() {
+  const env = readPublicEnv();
+  return createBrowserClient(env.NEXT_PUBLIC_SUPABASE_URL, env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+}
