@@ -6,7 +6,7 @@ import { NavLinks } from "@/components/layout/nav-links";
 export function AppSidebar() {
   return (
     <aside className="bg-sidebar text-sidebar-foreground border-sidebar-border hidden w-64 shrink-0 flex-col border-r md:flex">
-      <div className="flex h-16 items-center px-5">
+      <div className="flex h-20 items-center px-5">
         <Link href="/dashboard" aria-label="Ir al dashboard">
           <Logo />
         </Link>

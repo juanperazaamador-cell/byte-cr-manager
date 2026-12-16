@@ -19,7 +19,7 @@ export function MobileNav() {
         </Button>
       </SheetTrigger>
       <SheetContent side="left" className="bg-sidebar text-sidebar-foreground w-72 border-none p-0">
-        <SheetHeader className="h-16 justify-center px-5">
+        <SheetHeader className="h-20 justify-center px-5">
           <SheetTitle className="text-sidebar-foreground">
             <Logo />
           </SheetTitle>
